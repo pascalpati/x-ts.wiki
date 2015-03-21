@@ -1,12 +1,1 @@
-## Knowledge Base:
-### How to change gvim font:
-
-gvim configuration file is located in ./etc/vim/gvimrc
-
-enable the following lines and change the font
-
-    if has('gui_gtk2')
-      set guifont=Bitstream\ Vera\ Sans\ Mono\ 8
-    else
-      set guifont=-misc-fixed-medium-r-normal--14-130-75-75-c-70-iso8859-1
-    endif
+[Tools and Utilities](https://github.com/pascalpati/x-ts/wiki/Tools-and-Utilities)
