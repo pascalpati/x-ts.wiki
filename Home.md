@@ -1,7 +1,7 @@
 Welcome to the x-ts wiki!
 
-# Knowledge Base:
-## How to change gvim font:
+## Knowledge Base:
+### How to change gvim font:
 
 gvim configuration file is located in ./etc/vim/gvimrc
 
