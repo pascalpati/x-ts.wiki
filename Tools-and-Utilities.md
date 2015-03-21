@@ -1,1 +1,1 @@
-Editors
+[Editors](https://github.com/pascalpati/x-ts/wiki/Editors)
