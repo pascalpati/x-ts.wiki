@@ -1,4 +1,3 @@
-## Knowledge Base:
 ### How to change gvim font:
 
 gvim configuration file is located in ./etc/vim/gvimrc
